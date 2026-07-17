@@ -4,7 +4,7 @@ using namespace std;
 
 int main() {
 
-    cout<<"hola q mas, probando el soft"<<endl;
+    cout<<"hola q mas, probando el hardddd"<<endl;
 
     return 0;
 }
